@@ -40,7 +40,7 @@ sets:
     domain: traffic-knowledge
     level: A2
     path: sets/de/fuehrerschein-uebung
-    version: '1.1.0'
+    version: '1.1.1'
     lesson_count: 5
     tags:
       - knowledge
